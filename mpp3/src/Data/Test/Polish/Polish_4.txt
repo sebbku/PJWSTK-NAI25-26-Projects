@@ -1,0 +1,21 @@
+Transmisja analogowa
+
+Obraz jest transmitowany w postaci analogowej linia po linii – element analizujący przesuwa się po obrazie wzdłuż linii, a wartość sygnału w danej chwili odpowiada jasności tego punktu w tej samej chwili. W typowych warunkach pasmo sygnału telewizyjnego wynosi 6.5 lub 5.5 MHz, co daje około 800 rozróżnialnych punktów w linii. W celu uniknięcia silnego migotania obraz dzieli się na dwa półobrazy (pierwszy ma tylko linie parzyste, a drugi – tylko nieparzyste), nadawane kolejno po sobie.
+
+W skład pełnego sygnału telewizyjnego oprócz informacji o jasności (luminancji) wchodzi też informacja o kolorze (chrominancja), sygnały synchronizujące (wyznaczające początek nowej linii i nowego obrazu) oraz dźwięk.
+Systemy kodowania koloru
+Zbliżenie Pikseli RGB
+(czerwony-zielony-niebieski) w LCD TV:
+po prawej – pomarańczowy i niebieski,
+po lewej – większe zbliżenie
+Telewizor CRT
+Telewizor plazmowy
+Telewizor LED
+Telewizor OLED
+
+Ponieważ początki telewizji były wyłącznie monochromatyczne (czarno-białe) to wprowadzenie do telewizji koloru wymusiło stworzenie systemu kodowania koloru w sygnale telewizyjnym. W efekcie powstały trzy systemy: PAL, SECAM i NTSC, różniące się parametrami i uzyskiwaną jakością[4]. Ze względu na miejsce opracowania systemów kodowania koloru system NTSC (Ameryka Północna i zachodnia część Ameryki Południowej) jest używany tam, gdzie telewizja używa 30 obrazów na sekundę i 525 linii, a systemy PAL i SECAM (Europa) tam, gdzie sygnał ma 25 obrazów na sekundę i 625 linii, choć systemy kodowania koloru nie są połączone ze standardem telewizyjnym „na sztywno” (standard telewizyjny opisuje częstotliwości obrazów i linii, pasmo wizji itp., a system kodowania koloru metodę dodania koloru do sygnału monochromatycznego).
+
+W zastosowaniach specjalnych (np. telewizja przemysłowa, SSTV) mogą być wykorzystywane inne ilości linii, obrazów lub pasmo wizji niż w telewizji konsumenckiej.
+Struktura obrazu
+
+Najczęstszym rozwiązaniem uzyskiwania różnych kolorów jest zastosowanie mieszania barw w systemie RGB (czerwony-zielony-niebieski). Obraz składa się z bardzo dużej liczby pikseli, których kolory mogą być niezależnie zmieniane. Każdy piksel składa się z trzech części świecących w kolorach: czerwonym, zielonym i niebieskim (zobacz zdjęcie obok). Odpowiednie sterowanie intensywnościami tych składowych podpikseli powoduje powstanie wypadkowego koloru całego piksela. Kolorowi białemu odpowiada maksymalna intensywność świecenia wszystkich trzech składowych, kolorowi czarnemu – wszystkie podpiksele wygaszone. 

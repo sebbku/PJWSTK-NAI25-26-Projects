@@ -1,0 +1,25 @@
+Dříve zveřejněné texty s komentáři a poznámkami patří do Wikizdrojů (přičemž je nutné vzít v úvahu, nakolik musí být upraveny apod.). Komentáře mohou sestávat z kritických poznámek o textu samotném, komentářů v poznámkovém aparátu, referencí, úvodu, shrnutí, indexu, obrazového materiálu atd. Takové doplňky však musí být k původnímu textu přiřazeny takovým způsobem, že je možné identifikovat původní znění textu (možným technickým řešením je odlišná barva nebo paralelní zveřejnění původního textu bez takových komentářů). Pro vysvětlivky a komentáře nepocházejících z původního díla slouží {{Redakční poznámky}}
+Multimédia
+
+Různé audiovizuální komponenty mohou značně zvýšit kvalitu textů. Mohou to být kresby nebo fotografie – obaly knih, obrazový materiál z díla samotného, namluvené přednášky či recitace atd.
+
+Takový takový materiál, pokud má vyřešenou otázku autorských práv, bude nahrán na Commons.
+Co Wikizdroje nejsou
+
+Na Wikizdrojích se diskutovalo nejen o licenční politice, ale i o tom, pro jaké texty tento projekt otevřen není. Sporné dříve např. bylo, zda do Wikizdrojů patří třeba zdrojové kódy programů v různých programovacích jazycích. Diskuse, která byla vedena na vícejazyčném portálu Wikisource, došla k závěru, že ne.
+Příklady
+
+    vše, co jakýmkoliv způsobem porušuje autorská práva,
+    originální texty, tedy vlastní příspěvky uživatele samotného, zejména pokud ještě nebyly publikovány; to platí i tehdy, pokud je na Wikizdrojích zveřejní někdo jiný (originální texty lze publikovat na Wikiknihách),
+    reklama, spam a podobné příspěvky,
+    díla, která se nacházejí ve stádiu vzniku, resp. vývoje,
+    takzvaný referenční materiál, kam spadají zejména:
+        listiny a seznamy, zejména pokud jsou nestabilní (předsednictvo spolku…), ale i další často problematické seznamy (např. různé žebříčky oblíbenosti[1]),
+        matematické konstanty,
+        statistický materiál, tabulky s nějakými výsledky apod.,
+        kryptografický materiál,
+        zdrojové kódy programů,
+        recepty, pokud se nejedná o přepisy historických kuchařských knih[2]
+        pravidla různých her.
+
+Jedná-li se o všeobecná pravidla (recept apod.), pak se s největší pravděpodobností nejedná o dokument ve smyslu Wikizdrojů (v této verzi již někde zveřejněný), ale spíše o interpretaci či něčí soupis ve smyslu Wikiknih; jedná-li se o pravidla apod. již někde zveřejněná, lze s největší pravděpodobností vycházet z toho, že jsou chráněna autorským právem; nejsou-li, bylo by vhodnější zveřejnit je též na Wikiknihách. Dalším problematickým bodem jsou fragmenty.[3] 

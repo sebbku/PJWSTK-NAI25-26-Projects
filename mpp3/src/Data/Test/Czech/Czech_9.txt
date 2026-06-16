@@ -1,0 +1,24 @@
+Na této stránce je popsán základní postup, jak vytvořit nový článek na Wikipedii. Napsání nového článku předpokládá pochopení alespoň základních principů a pravidel Wikipedie a vyvinutí určitého úsilí, aby nový článek plnil nejnutnější kritéria a nebyl po uplynutí lhůty smazán. To se týká zejména málo encyklopedicky významných témat psaných nezkušenými nováčky.
+
+Nový článek můžete připravit třemi základními způsoby:
+
+    Napsáním od nuly podle nalezených zdrojů. To je sice náročnější metoda, ale zato nejpřesnější.
+    Překladem z cizojazyčné Wikipedie. Tato metoda je sice jednodušší, ale zato méně přesná, například pokud udělal chybu už autor článku na cizojazyčné Wikipedii.
+    Převzetím a rozšířením části z jiného článku české Wikipedie. Tato metoda je velmi náročná a vyžaduje dostatek zkušeností.
+
+Ve zbytku stránky se zaměříme spíše na první možnost.
+
+Před psaním článku byste měl(a) ovládat alespoň základy editace na Wikipedii. Vyzkoušejte si nejprve práci na pískovišti, pokuste se napřed rozšiřovat a vylepšovat jiné články, např. krátké pahýly. Tím nejen velmi pomůžete Wikipedii, ale navíc získáte potřebné zkušenosti k vytvoření nového článku.
+
+Pokud nemáte dostatek zkušeností nebo chcete založit rozsáhlejší článek, bude pro vás užitečné založit článek na svém uživatelském pískovišti (po přihlášení). To vám poskytne časově neomezený prostor pro zpracování článku před jeho zveřejněním.
+Volba tématu
+
+Zamyslete se, zda je vaše téma pro encyklopedii vhodné a dostatečně významné. Nejjednodušší je si uvědomit, jestli byste vaše téma očekával(a) i v encyklopedii papírové (knižní). Pokud myslíte, že ano, pak se ujistěte, že máte k dispozici alespoň minimální základní informace o tématu potřebné k napsání encyklopedického článku.
+
+Pokud si stále nejste jistý/á encyklopedičností tématu, nevytvářejte zejména články:
+
+    propagační propagující produkty, nebo firmy, které nejsou celospolečensky významné. O celospolečensky významných produktech nebo firmách (např. Škoda Auto nebo Paralen) pak pište vždy z neutrálního úhlu pohledu. To samé platí například i u článků o politice, náboženství nebo o čemkoliv jiném, co by mohlo být kontroverzní nebo neobjektivní. Vždy pište nestranně, bez subjektivního odsuzování nebo obdivu;
+    o sobě nebo o svých blízkých. Pokud vy nebo vaši blízcí jste dostatečně encyklopedicky významní, někdo jiný určitě dřív nebo později vytvoří článek za vás;
+    kopírující cizí práci nebo jinak porušující autorská práva. Mohl(a) byste tím Wikipedii poškodit. Cizí práci můžete kopírovat pouze pokud jste si jistý/á, že se jedná o volné dílo nebo pokud k tomu máte svolení autora. Tuto skutečnost je dobré vždy doložit na diskusní stránce. Raději čerpejte z literatury tak, že ze získaných informací formulujete vlastní text.
+
+Podrobnější nápovědu naleznete na stránce Wikipedie:Co Wikipedie není.

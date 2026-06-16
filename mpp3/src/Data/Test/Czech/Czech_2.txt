@@ -1,0 +1,30 @@
+Wikizdroje (anglicky Wikisource) jsou jeden z projektů nadace Wikimedia, který se zabývá uchováváním volně dostupných textů a dokumentů, a to jak primárních zdrojů v libovolném jazyce, tak i jejich překladů. Wikizdroje jsou tedy svobodná, otevřená knihovna.
+
+Projekt Wikisource vznikl jako vícejazyčný projekt, který dodnes existuje na adrese wikisource.org. Vedle něj existuje více než padesát jazykových verzí, jako jsou i české Wikizdroje, které se postupem času z wikisource.org odštěpily, české Wikizdroje v březnu 2006 (viz Kroniku). To je podstatný rozdíl ve srovnání s jinými projekty jako Wikislovník, Wikicitáty atp. včetně Wikipedie, které z nějakého mateřského vícejazyčného projektu nevznikly a nejsou na něj vázány.
+
+Všechny tyto projekty fungují na stejném programovém vybavení MediaWiki jako ostatní projekty nadace Wikimedia.
+Co jsou Wikizdroje
+
+Wikizdroje jsou sbírka původních textů a dokumentů. Místo zde mají různé texty, které již byly někde zveřejněny (a byly dostupné většímu počtu čtenářů), a přirozeně i překlady (i vlastní) takových textů. Patří sem mimo jiné literární texty, tedy próza, poezie atd. Mnohdy takové texty slouží k doplnění či ilustraci odpovídajících článků na české Wikipedii.
+
+V úvahu přicházejí tištěné i elektronické texty (např. z internetu); obohacením mohou být i naskenovaná původní či jinak významná vydání. Ve zvláštních případech přichází do úvahy i zveřejnění více verzí téhož textu.
+
+Při kopírování textů z internetu je nutné přihlížet k různým kritériím: jde o původní text, nebo byl tento někým přepracován (modernizován, zkrácen či jinak „vylepšen“)? jedná se o seriózní zdroj (blogy nebo rozesílané emaily nejsou ve většině případů za takové považovány)? atd.
+
+Jazykem, v němž zde mohou být dokumenty zveřejněny, je čeština včetně jejích současných i dřívějších dialektů a historických vývojových forem. Dokumenty v jiných jazycích patří na příslušnou jazykovou verzi. To platí i o překladech původně českých textů do jiného jazyka nebo např. proslovech českých politiků v cizím jazyce.
+Původní texty
+
+Původní texty, zdroje, prameny jsou hlavní část textů na Wikizdrojích; předpokládá se, že se nejedná o kompilát z více textů, dále, že text byl již publikován věrohodnými médii (zveřejnění na internetovém blogu výslovně nestačí). Příklady:
+
+    romány, básnické sbírky, almanachy,
+    jednotlivé povídky, básně, písně, novinové články,
+    historicky významná díla (jako národní hymny, ústavy, obdobné – i právní – dokumenty),
+    řeči a proslovy,
+    prohlášení a otevřené dopisy,
+    písně, církevní chorály,
+    disertace a podobné práce za předpokladu, že byly uznány věrohodnou akademickou institucí.
+
+Sem se počítají i anonymní texty, resp. texty, kde autorství již nelze zjistit (mnohdy u historických dokumentů).
+Přidaná hodnota
+
+Přidaná hodnota k jinému pramenu: jedná se o jistou výjimku v tomto výběru, kdy Wikizdroje akceptují přidanou hodnotu k již existujícím textům ve formě překladu, komentářů a multimédií; vychází se přitom z toho, že se nejedná o zveřejnění nového (ještě nepublikovaného) textu, ale o zveřejnění přidané hodnoty k již existujícímu textu. 

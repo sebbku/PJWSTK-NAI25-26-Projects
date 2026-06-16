@@ -1,0 +1,21 @@
+asane Teto (Japanese: 重音テト, pronounced [kasane teꜜto]) is a virtual singer with a voicebank for UTAU, a singing voice synthesizer software. The character was initially created as a joke for April Fools' Day 2008 on the Japanese textboard 2channel,[† 2] but she was later made into an actual voicebank in the same year. Teto has been introduced as a "diva born from a hoax".[1]
+
+Along with the UTAU voicebank, Kasane Teto was released as a voice model in 2021 for TALQu,[† 3] a text-to-speech software developed by Haruqa Software, in 2023 for Synthesizer V AI,[2] in 2025 for VOICEPEAK,[3] a text-to-speech software developed by AH-Software, and in 2025 for Synthesizer V 2 AI.[† 4]
+Character
+
+Kasane Teto is officially stated to be 31 years old or 15.5 years old. In her earliest design, she was 159.5 cm (5 ft 2.8 in) tall and weighed 47 kg (104 lb; 7 st 6 lb). She is listed as liking baguettes (which she is frequently depicted with in fanart) and having a tsundere personality.[† 5]
+History
+Creation
+
+Kasane Teto's origins come from 2channel, a Japanese bulletin board. In 2008, a group of users devised a plan to make a fake Vocaloid character. Character names, hairstyles, genders, ages, likes, dislikes, special skills, and other traits were randomly selected from among the suggestions of 2channel users and consolidated into a single character, which would be shown as a prank for April Fools' Day. On 6 April 2008, she appeared for the first time on video, and on 13 April 2008, the first voicebank for Teto was released, with Oyamano Mayo as the voice provider. The first song using her voice was released on 1 June 2008.[4][† 5]
+
+The rights holders who provided the character design and voice of Kasane Teto established the circle "TWINDRILL" in 2009 to promote and manage the character. Although Kasane Teto was a parody character of Crypton Future Media's series of Vocaloid singers, Twindrill organised the rights and established a cooperative relationship with Crypton from 2009 to 2010. Since 2010, Crypton has been the point of contact for commercial use.[1]
+2010s and 2020s
+
+Teto continued to make an impact on the Vocaloid community, with many songs being released. In 2012, a DLC pack for Hatsune Miku: Project DIVA F featured her.[5] In 2013, she appeared as a part of Hatsune Miku's act in the Sapporo Snow Festival.[6]
+Synthesizer V
+Music video for "BIRDBRAIN" by Jamie Paige, using the Synthesizer V software
+
+For the 15th anniversary of Teto on 1 April 2023, Japanese software developer AH-Software announced they would be partnering with Twindrill and Crypton Future Media to produce a Synthesizer V AI voice database for the character, its first full commercial release. On 3 April 2023, Kasane Teto AI version 104 was announced. For the occasion, a significant redesign was made, giving Teto a new outfit to stand apart from being a Hatsune Miku parody. The deep learning technology in Synthesizer V made use of singing from the voice provider rather than concatenative phoneme samples like UTAU. This allowed for cleaner, more natural synthesis and various features such as "vocal modes" for expression and the ability to sing in any language that Synthesizer V AI supports via "cross-lingual synthesis". Synthesizer V AI Kasane Teto was released on 27 April 2023, and has received frequent updates.[4][7] A limited "lite" voice database for the same software was released soon after on 8 May 2023, available for free download.
+
+On 30 October 2025, AH-Software announced a Kasane Teto voice database for Synthesizer V 2 AI, which was released on 27 November 2025.[† 4]

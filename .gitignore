@@ -1,0 +1,77 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Środowiska wirtualne i pakiety
+.venv/
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testy i logi
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+.cache
+
+# --- Java (IntelliJ/Maven/Gradle) ---
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+target/
+build/
+bin/
+out/
+.gradle/
+.settings/
+.classpath
+.project
+.metadata/
+*.log
+
+# --- IDE i systemy ---
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# Systemowe i edytory
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*~
+*.bak
+
+# --- Inne ---
+# Logi i pliki tymczasowe
+*.log
+*.tmp
+*.temp

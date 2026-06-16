@@ -1,0 +1,7 @@
+Další předpoklady
+
+Vzhledem k požadavkům autorského práva musí zde zveřejněné texty splňovat několik dalších (technických) kritérií:
+
+    důležitý je zdroj, odkud byl text převzat, ideálně s odkazem na online kopii
+    ještě důležitější je pak licence: texty musí být volně dostupné (tedy stát pod licencí Public domain) nebo svobodné licenci (GFDL, CC),
+    text již musel být někde publikován – zveřejňování originálních textů se nepředpokládá (výjimku tvoří překlady textů, které již byly publikovány jinde v jiném jazyce).
