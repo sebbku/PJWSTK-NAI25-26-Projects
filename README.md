@@ -50,6 +50,10 @@
 
     Implementacja klasyfikatora z wygładzaniem Laplace’a dla pierwszego atrybutu. Wynikiem jest dokładność oraz macierz omyłek.
 
+5. __MPP 5: K-Means__
+
+    Implementacja algorytmu grupowania na bazie centroidów i entropii.
+   
 6. __MPP 6: Problem plecakowy__
 
     Porównanie dokładności i wydajności dla podejścia heurystycznego oraz zachłannego.
