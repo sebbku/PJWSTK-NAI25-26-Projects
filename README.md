@@ -40,15 +40,15 @@
 
 2. __MPP 2: Perceptron__
 
-    Implementacja klasy Perceptron z metodami Compute oraz Learn. Umożliwia ręczne testowanie wag i progów.
+    Implementacja klasy Perceptron, która stwierdza, czy dana próbka z zbióru Iris należy do tej samej grupy, czy nie
 
 3. __MPP 3: Jednowarstwowa sieć neuronowa__
 
-    Klasyfikacja języków naturalnych na podstawie wektorów proporcji liter (26 znaków alfabetu). Zawiera dwie wersje uczenia: z funkcją skokową oraz z funkcją identycznościową i normalizacją.
+    Klasyfikacja języków na podstawie wektorów proporcji liter.
 
 4. __MPP 4: Naiwny Bayes__
 
-    Implementacja klasyfikatora z wygładzaniem Laplace’a dla pierwszego atrybutu. Wynikiem jest dokładność oraz macierz omyłek.
+    Implementacja klasyfikatora z wygładzaniem Laplace’a dla zerowego atrybutu. Wynikiem jest dokładność oraz macierz omyłek.
 
 5. __MPP 5: K-Means__
 
